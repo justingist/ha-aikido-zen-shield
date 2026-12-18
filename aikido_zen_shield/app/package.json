@@ -1,0 +1,13 @@
+{
+  "name": "aikido-zen-shield",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zen-protected reverse proxy for Home Assistant",
+  "main": "server.js",
+  "license": "AGPL-3.0-or-later",
+  "dependencies": {
+    "@aikidosec/firewall": "1.9.3",
+    "express": "5.3.0",
+    "http-proxy-middleware": "4.2.2"
+  }
+}

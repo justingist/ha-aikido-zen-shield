@@ -1,0 +1,29 @@
+name: Aikido Zen Shield
+version: "0.1.0"
+slug: aikido_zen_shield
+description: Reverse proxy in front of Home Assistant, guarded by the Aikido Zen in-app firewall
+url: https://github.com/justingist/ha-aikido-zen-shield
+arch:
+  - aarch64
+  - amd64
+init: false
+startup: application
+boot: auto
+ports:
+  8080/tcp: 8124
+ports_description:
+  8080/tcp: Protected entry point for Home Assistant (point your port-forward or tunnel here)
+options:
+  aikido_token: ""
+  block: false
+  upstream: "http://homeassistant:8123"
+  trust_proxy: false
+  client_ip_header: ""
+  debug: false
+schema:
+  aikido_token: password
+  block: bool
+  upstream: url
+  trust_proxy: bool
+  client_ip_header: str?
+  debug: bool
